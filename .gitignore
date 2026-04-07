@@ -1,0 +1,14 @@
+*.class
+*.log
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS
+Thumbs.db
+Desktop.ini
+
